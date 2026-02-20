@@ -1,3 +1,6 @@
+import "./theme.css"
+import "./global.css"
+
 export default function App() {
   return (
     <main>
